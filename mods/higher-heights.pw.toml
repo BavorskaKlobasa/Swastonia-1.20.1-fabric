@@ -1,0 +1,13 @@
+name = "Higher Heights Mod"
+filename = "HigherHeightsUltimate512+_1.20-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f8b010f2b53d1e1693bcb09f15050173ce9c4daf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8694028
+project-id = 1661378

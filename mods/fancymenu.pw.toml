@@ -1,0 +1,13 @@
+name = "FancyMenu"
+filename = "fancymenu_fabric_3.11.0_MC_1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d98ebdf6df341788e9ab435f8d40df76b5dc8bea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9764711
+project-id = 367706

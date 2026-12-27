@@ -5,6 +5,11 @@ file = "README.md"
 hash = "a119a8b46d0cfe709c6243c7752d87f721999a60f78fb5b5b5ec3f20b7cd2d98"
 
 [[files]]
+file = "cavebuilderpack.pw.toml"
+hash = "234146eb9baf3376eb4ff1897cdd8419af31ce4dac953231bcda7e39133c3723"
+metafile = true
+
+[[files]]
 file = "config/fancymenu/animation_controller_states.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -385,56 +390,68 @@ file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
-file = "mods/HigherHeightsUltimate512+_1.20-1.20.1.jar"
-hash = "48a6eceeeb606c88a79d6f019ebedea1d67c3b93966c93407b65975fee1a2930"
+file = "mods/connectivity.pw.toml"
+hash = "dfb3791da12798522449390e0bd4199ee47ee682c10e37dffa534713decd9913"
+metafile = true
 
 [[files]]
-file = "mods/Insane tnt 1.20.1 version 1.4 Fabric.jar"
-hash = "10b16204300e5376a40a655ac5c1d412cc851e37a50490a5b587213ce2374311"
+file = "mods/cupboard.pw.toml"
+hash = "8a0ca848c88fe0f399a0e733aea47fbdde3e5ab4a3cdda8fff7f70e16fdbb420"
+metafile = true
 
 [[files]]
-file = "mods/MoreLeads-fabric-1.20.1-1.3.0.jar"
-hash = "d6e1d4962653ee087e1efec8457d235f5941c318361725f78a4bb8058ff743a2"
+file = "mods/fabric-api.pw.toml"
+hash = "76c4b5a7d1d354d678ff27afdc45134c357933d57f889f6738ca7a9d24772508"
+metafile = true
 
 [[files]]
-file = "mods/connectivity-fabric-1.20.1-7.6.jar"
-hash = "e7314a5ccb1952ba0430e3a69dd9c13bf79c2f3eee48359d2f6d08a57a9e4a23"
-
-[[files]]
-file = "mods/cupboard-fabric-1.20.1-3.7.jar"
-hash = "6d754fa688818e46121ddce930abf71a5e6e9dca500381c71bf876acc6b85e28"
-
-[[files]]
-file = "mods/fabric-api-0.92.7+1.20.1.jar"
-hash = "d5e7750a599ee23d1e8ce1716f27c4761f4e7a84e8a08d5eb8f0ad8c155c8cb1"
-
-[[files]]
-file = "mods/fancymenu_fabric_3.11.0_MC_1.20.1.jar"
-hash = "9e290648640aa409258a484717da7bf406c08d8608f159e3b8a31d05fdb7d3f2"
+file = "mods/fancymenu.pw.toml"
+hash = "36d2e1619931b8d6319891d58d7fae773eb87efd3e06c2433f3277a4943d1ccf"
+metafile = true
 
 [[files]]
 file = "mods/gravity-changer-1.1.2+mc1.20.1.jar"
 hash = "f7548163dbc68f1fa82fed85453178ce2881f7bf3cd97334136f0c1ac11153b8"
 
 [[files]]
-file = "mods/immersive-portals-5.2.0-mc1.20.1-fabric.jar"
-hash = "e1a318c696a16158b93855da9d4fcd4f606fc6b1053f08328d013b9cf23fa76e"
+file = "mods/higher-heights.pw.toml"
+hash = "aa769a30afdeb0736dff04df82f797bee11ffe07c82046948ae7d08054c8526d"
+metafile = true
 
 [[files]]
-file = "mods/immersive_paintings-0.6.13+1.20.1-fabric.jar"
-hash = "ecd7ef5e513e8f6b74bb3ed045f235deef83c1e469bf34d73885662c91511434"
+file = "mods/immersive-paintings.pw.toml"
+hash = "57abf8ef299f0992498886530af4063264c5d0f63b642ef927e34d6a5fc625c5"
+metafile = true
 
 [[files]]
-file = "mods/iris-1.7.6+mc1.20.1.jar"
-hash = "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
+file = "mods/immersive-portals-mod.pw.toml"
+hash = "479fd022a2745f4d2f661fda8026c096faf34d38d26f6a78585eec5c5e9c10c7"
+metafile = true
 
 [[files]]
-file = "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar"
-hash = "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6"
+file = "mods/insane-tnt.pw.toml"
+hash = "6354911bb5233308cdef3def275778597b77120cdb70406db5c30a0c7e59de98"
+metafile = true
 
 [[files]]
-file = "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
-hash = "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7"
+file = "mods/irisshaders.pw.toml"
+hash = "bc64bb0f72acc944a8f6fd48e6147c698efd0456d6c63c27847bcaa896addd84"
+metafile = true
+
+[[files]]
+file = "mods/konkrete-fabric.pw.toml"
+hash = "34f9d95129ee85e65fb0c4c982b76c247bb11b59ca5bf50a84dd5daae33c51f6"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "2af509457d13907cf0b48f2f0997750c07e0349f6522b87f8b4bcd1794aa2559"
+metafile = true
+
+[[files]]
+file = "mods/moreleads.pw.toml"
+hash = "29b11e5e9d937656dc539d76525eeee0a47b83367ebac681c2c515c8cfaffa4c"
+metafile = true
 
 [[files]]
 file = "mods/panorama/panorama-17963909035.zip"
@@ -445,16 +462,14 @@ file = "mods/panorama/panorama-17963909700.zip"
 hash = "baa74e1fd82a19cabcdde5ce4b0d66db3292650c46a4169d1e17a010ab234c03"
 
 [[files]]
-file = "mods/puzzle-fabric-2.3.0+1.20.1.jar"
-hash = "76d3405214fc7e68ebafee557bb94275b80de08d05887b6cc81839ebe5e42224"
+file = "mods/puzzle.pw.toml"
+hash = "0e9269ed8c941802707bf021f450abafeb0d2e845941ba2b3934d663933bf9c7"
+metafile = true
 
 [[files]]
-file = "mods/sodium-fabric-0.5.13-mc1.20.1.jar"
-hash = "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
-
-[[files]]
-file = "mods/watermedia-3.0.3.jar"
-hash = "e30dc528351b897999f8cbd99f3e73a4e3cec02c6e54f51eaf15b91a09ea1fc2"
+file = "mods/sodium.pw.toml"
+hash = "356a264757b1b5d0eda01c8c09ec7dd40062e93003d1e5ee027d3215eef2e0ce"
+metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries-3-0-4.pw.toml"
@@ -462,16 +477,23 @@ hash = "c98fb2a0e12d925cba2d56a33aa5cf61603633a2c4313fe10f9f4c38b04b9f79"
 metafile = true
 
 [[files]]
-file = "mods/worldedit-mod-7.2.15-1.20.1-fabric-forge (1).jar"
-hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+file = "mods/watermedia.pw.toml"
+hash = "24615672741b0f29fc7d5aeb889b2ff1f8bc53078d200a4082eb41e549b42cdd"
+metafile = true
 
 [[files]]
-file = "mods/xaeroworldmap-fabric-1.20.1-1.40.16.jar"
-hash = "1272928dca90c2bfa209f7a3e80aedd742e2438ab0b6a769b29ac8010bedffd9"
+file = "mods/worldedit.pw.toml"
+hash = "bd1dc13316e2aa9b56c89e7e974057f8da8d6bbfe707ba4210109fc612b782e3"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3739dc303e80858ccf5ca4f5d35cef5bd1074ef1410bf8587c658a5aa3b8c7c3"
+metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1b40b140b18a66cca6de3b7b25a8ae2ef56da3b06f3788a98092f2e14b12d632"
+hash = "8511b0a462badd80ac827474bbc20a2bc1dd591bf450e470cd02c18af76913ac"
 
 [[files]]
 file = "resourcepacks/Swastonia Epsilon Edition.zip"

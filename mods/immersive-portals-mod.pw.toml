@@ -1,0 +1,13 @@
+name = "Immersive Portals"
+filename = "immersive-portals-5.2.0-mc1.20.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e0327d781901bb6f1caa72dde38846863cf53517"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7247098
+project-id = 332273

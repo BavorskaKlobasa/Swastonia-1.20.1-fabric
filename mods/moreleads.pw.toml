@@ -1,0 +1,13 @@
+name = "More Leads"
+filename = "MoreLeads-fabric-1.20.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f78b7b5759c6fa29d634ec6548470447592b0bae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6469382
+project-id = 610055

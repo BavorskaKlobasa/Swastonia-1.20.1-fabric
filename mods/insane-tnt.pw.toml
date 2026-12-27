@@ -1,0 +1,13 @@
+name = "Insane TNT"
+filename = "Insane tnt 1.20.1 version 1.4 Fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "347766fce7e2f428a79d7dc6ab83c031eb05b2f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4957016
+project-id = 851794
