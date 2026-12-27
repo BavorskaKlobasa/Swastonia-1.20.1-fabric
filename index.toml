@@ -94,7 +94,7 @@ hash = "165604cebe6ff407b3a15b0817b30084c3d7bc1fc56fde2877b5390ead76e9f8"
 
 [[files]]
 file = "config/fancymenu/customization/swastonia.txt"
-hash = "b5cc0fc7e8c68cf23925fbd8172f6960066f55491f16b14380b965cb4079ec90"
+hash = "dbc1375ff0f5cdd2f04c087296907fd0245bce121856b0cc4296da97a4f9f28c"
 
 [[files]]
 file = "config/fancymenu/customization/three.txt"
@@ -114,7 +114,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "467651f5bc84c8188588add91beb3d53103d8b77c1fc2eee2e1ec4efdc6d9156"
+hash = "271e5647afc394d212c8e2da769246a5370361d4f88ab5973515365e458a23be"
 
 [[files]]
 file = "config/fancymenu/profile.json"
