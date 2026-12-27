@@ -1,12 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.puzzle_cache/mojangstudios.png"
-hash = "82a6d55aee94314fadaab2f4694d98c6e5502679d6c4410fb079ef11ad8859e5"
-
-[[files]]
-file = "config/.puzzle_cache/splash_background.png"
-hash = "503fc9497adaa405008f243f257e1bcc19a1052f60b088bd00af6646c84513db"
+file = "README.md"
+hash = "a119a8b46d0cfe709c6243c7752d87f721999a60f78fb5b5b5ec3f20b7cd2d98"
 
 [[files]]
 file = "config/fancymenu/animation_controller_states.json"
