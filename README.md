@@ -37,15 +37,7 @@
 Мы с пацанами членососим
 Он мне присунет пока дрочит
 Член повышает градус в жопе
-You might also like
-Family Matters
-Drake
-Houdini
-Eminem
-my guitar
-airwayy
-Седая ночь (Grey Night)
-Юрий Шатунов (Yurii Shatunov)
+
 [Куплет 2]
 Не поменяю хуй на дырку в пизде
 Пидоры меняют кузовы чёрных BMW
