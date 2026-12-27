@@ -1,0 +1,13 @@
+name = "Swastonia Krajina Edition"
+author = "Bavorska"
+version = "Zeta"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3ece2527eaefc5d848bdede9537148e50feb5ca3ee47ab6c3499db171863a226"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "1.20.1"

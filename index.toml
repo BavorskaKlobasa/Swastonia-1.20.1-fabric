@@ -1,0 +1,494 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/.puzzle_cache/mojangstudios.png"
+hash = "82a6d55aee94314fadaab2f4694d98c6e5502679d6c4410fb079ef11ad8859e5"
+
+[[files]]
+file = "config/.puzzle_cache/splash_background.png"
+hash = "503fc9497adaa405008f243f257e1bcc19a1052f60b088bd00af6646c84513db"
+
+[[files]]
+file = "config/fancymenu/animation_controller_states.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/fancymenu/assets/123321.wav"
+hash = "250d2b4482d3c0a3dfc5cfc653d108393037ef21034b7760371407d56dff2a84"
+
+[[files]]
+file = "config/fancymenu/assets/1499.mp4"
+hash = "d56a3bc8ba55873e2b3ad357815d45af7bc2b81d1feb65151ac1a25aff524388"
+
+[[files]]
+file = "config/fancymenu/assets/bblb.wav"
+hash = "827db1d41bb63449cfed2ae59b8dded384f4c2df783a1c3e3ca5252ab9531e79"
+
+[[files]]
+file = "config/fancymenu/assets/five.mp4"
+hash = "46fa4b637f7d6661b2413312e7d57376b230943d80dbfd25326f2962793407fd"
+
+[[files]]
+file = "config/fancymenu/assets/fivev.wav"
+hash = "2aba7ed0a0fb0d975bc978d587bd09962c7a7ce43cb16ad28cd2a8e60c8578de"
+
+[[files]]
+file = "config/fancymenu/assets/four.mp4"
+hash = "dcbde45d84798f694d48d2195db5d686f47b93f5d025a3772bec630ef3cc589c"
+
+[[files]]
+file = "config/fancymenu/assets/one.mp4"
+hash = "dce533d5e3ce97de7a4e8599ea847efab7bbcfcfe3a6af904e50f825a40318ea"
+
+[[files]]
+file = "config/fancymenu/assets/oneo.mp3"
+hash = "80965ec176f92652fc1520399a837525474a2b92f4e3d24975d18587249bae32"
+
+[[files]]
+file = "config/fancymenu/assets/oneo.wav"
+hash = "3b360ffa9615fd793a55389120ec749c7574ecff8457ba3285531863699d720d"
+
+[[files]]
+file = "config/fancymenu/assets/six.mp4"
+hash = "935b02416f2e49d24934fc2375b19c938ce7b38608366e6460f2e8e74b034334"
+
+[[files]]
+file = "config/fancymenu/assets/splashes.txt"
+hash = "bd408c75d6c48298aeddbfe94108b406794e6d028f740eb6f8544ea076030494"
+
+[[files]]
+file = "config/fancymenu/assets/swistonnorm.png"
+hash = "057ed18ad00c702fc34b224a816fc6f55a720e62e98802cdda25bf4e4e3b346e"
+
+[[files]]
+file = "config/fancymenu/assets/three.mp4"
+hash = "394481e8b878fcc601f851bee9002d735b0f1727456793d905fa818492ad5bbe"
+
+[[files]]
+file = "config/fancymenu/assets/two.mp4"
+hash = "11b1dbdce8c7a49bef9563cd071e61cb2b16ef9328dd1a4673a7f58873f48dc6"
+
+[[files]]
+file = "config/fancymenu/audio_element_controller_metas.json"
+hash = "d79ce99f5fe01a1ad94d3b5d00067db8e6fd3c58d557a8f00ed2aab8973afe85"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "6f839fad9a09709e9c2d1b269218da6a515ea31495575de5bdbc901147740327"
+
+[[files]]
+file = "config/fancymenu/customization/five.txt"
+hash = "5c7527e75eb69415cf6eda27b2381bf026b11cd831134b078ed1aaaae9805311"
+
+[[files]]
+file = "config/fancymenu/customization/four.txt"
+hash = "7133fb439c27772b5edf62a376af72331ea1aeaa0a36b45fb7a6673b55ea4754"
+
+[[files]]
+file = "config/fancymenu/customization/one.txt"
+hash = "73898b261ff62e9e4509db744d1c610fc80e2ada7e595626e8ebf5fbe3436a10"
+
+[[files]]
+file = "config/fancymenu/customization/six.txt"
+hash = "165604cebe6ff407b3a15b0817b30084c3d7bc1fc56fde2877b5390ead76e9f8"
+
+[[files]]
+file = "config/fancymenu/customization/swastonia.txt"
+hash = "b5cc0fc7e8c68cf23925fbd8172f6960066f55491f16b14380b965cb4079ec90"
+
+[[files]]
+file = "config/fancymenu/customization/three.txt"
+hash = "0783ed468acce0e689b5840879df01b9cc39caddb8b9eb70ed88cca17e8af8fe"
+
+[[files]]
+file = "config/fancymenu/customization/two.txt"
+hash = "904ee3d48b202f1c030548099755dd9ab41999f06b7a4ed917925df9770295f0"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "21a187bf3734aebbf2ed6fa2725e58e9798f988ec25f98444ad9c2880a6ce58f"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "467651f5bc84c8188588add91beb3d53103d8b77c1fc2eee2e1ec4efdc6d9156"
+
+[[files]]
+file = "config/fancymenu/profile.json"
+hash = "a51a8d1f7d1c631f4f3585e6151c96169f17c45e75340240ef5272ff74e7c19d"
+
+[[files]]
+file = "config/fancymenu/profile_icon.png"
+hash = "a2235eea1882ac3b65707e942376bc55dc4b47e5c61bd8ae2fe0efafec9a9c25"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/animation_controller_states.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/123321.wav"
+hash = "250d2b4482d3c0a3dfc5cfc653d108393037ef21034b7760371407d56dff2a84"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/1499.mp4"
+hash = "d56a3bc8ba55873e2b3ad357815d45af7bc2b81d1feb65151ac1a25aff524388"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/bblb.wav"
+hash = "827db1d41bb63449cfed2ae59b8dded384f4c2df783a1c3e3ca5252ab9531e79"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/five.mp4"
+hash = "46fa4b637f7d6661b2413312e7d57376b230943d80dbfd25326f2962793407fd"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/fivev.wav"
+hash = "2aba7ed0a0fb0d975bc978d587bd09962c7a7ce43cb16ad28cd2a8e60c8578de"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/four.mp4"
+hash = "dcbde45d84798f694d48d2195db5d686f47b93f5d025a3772bec630ef3cc589c"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/one.mp4"
+hash = "dce533d5e3ce97de7a4e8599ea847efab7bbcfcfe3a6af904e50f825a40318ea"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/oneo.mp3"
+hash = "80965ec176f92652fc1520399a837525474a2b92f4e3d24975d18587249bae32"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/oneo.wav"
+hash = "3b360ffa9615fd793a55389120ec749c7574ecff8457ba3285531863699d720d"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/six.mp4"
+hash = "935b02416f2e49d24934fc2375b19c938ce7b38608366e6460f2e8e74b034334"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/splashes.txt"
+hash = "d8f2f948c13616ab0e732fc54e53fe8c4c17698f101d587ed59bb8e2e455a385"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/three.mp4"
+hash = "394481e8b878fcc601f851bee9002d735b0f1727456793d905fa818492ad5bbe"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/assets/two.mp4"
+hash = "11b1dbdce8c7a49bef9563cd071e61cb2b16ef9328dd1a4673a7f58873f48dc6"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/audio_element_controller_metas.json"
+hash = "d79ce99f5fe01a1ad94d3b5d00067db8e6fd3c58d557a8f00ed2aab8973afe85"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customizablemenus.txt"
+hash = "6f839fad9a09709e9c2d1b269218da6a515ea31495575de5bdbc901147740327"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/five.txt"
+hash = "5c7527e75eb69415cf6eda27b2381bf026b11cd831134b078ed1aaaae9805311"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/four.txt"
+hash = "7133fb439c27772b5edf62a376af72331ea1aeaa0a36b45fb7a6673b55ea4754"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/one.txt"
+hash = "73898b261ff62e9e4509db744d1c610fc80e2ada7e595626e8ebf5fbe3436a10"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/six.txt"
+hash = "165604cebe6ff407b3a15b0817b30084c3d7bc1fc56fde2877b5390ead76e9f8"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/swastonia.txt"
+hash = "963a6eda5c4bb4aba55216daf3a1e30786e0f7935879c6ab364c911f7b2792fb"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/three.txt"
+hash = "0783ed468acce0e689b5840879df01b9cc39caddb8b9eb70ed88cca17e8af8fe"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/customization/two.txt"
+hash = "904ee3d48b202f1c030548099755dd9ab41999f06b7a4ed917925df9770295f0"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/layout_editor/widgets/element_layer_control.lewidget"
+hash = "21a187bf3734aebbf2ed6fa2725e58e9798f988ec25f98444ad9c2880a6ce58f"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/options.txt"
+hash = "3d76d217a5009fb28fc8b511cb12c3c40514b486d0e32fe8b224a01306366143"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/profile.json"
+hash = "6d20ecc02c01ee545cb25dc8d90e040783affb0b66f861be3e2921f8da4b5f62"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/fancymenu/profiles/profile_ac90ef/video_element_controller_metas.json"
+hash = "6a0951818f7b083d08167489a9b042d4d369de55f9dfdc2dffaa516b84db390e"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/fancymenu/video_element_controller_metas.json"
+hash = "6a0951818f7b083d08167489a9b042d4d369de55f9dfdc2dffaa516b84db390e"
+
+[[files]]
+file = "config/gravity_changer.json"
+hash = "9ce77b962a2013c8f93e6a040415f2bef7bd6205df03e21d2180c25ed67624f2"
+
+[[files]]
+file = "config/immersive_paintings.json"
+hash = "65503c4720dd1017227041ee6ce26650a75a123af7331d66c5fac0a2cdace94c"
+
+[[files]]
+file = "config/immersive_portals.json"
+hash = "1b349fa24ead559abb0a140d8e9fa788b80627791c83eee9be901751762b6b20"
+
+[[files]]
+file = "config/konkrete/locals/de_de.local"
+hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
+
+[[files]]
+file = "config/konkrete/locals/en_us.local"
+hash = "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a"
+
+[[files]]
+file = "config/konkrete/locals/pl_pl.local"
+hash = "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8"
+
+[[files]]
+file = "config/konkrete/locals/pt_br.local"
+hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+
+[[files]]
+file = "config/puzzle.json"
+hash = "da3c7a3a2fa304c550e1176e7f180835d894f0e90080625c314872d295efbe93"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "2dba340361d9a5e4b4b86e8a5707532c9153185318960e29c6b9217f586d4daa"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "mods/HigherHeightsUltimate512+_1.20-1.20.1.jar"
+hash = "48a6eceeeb606c88a79d6f019ebedea1d67c3b93966c93407b65975fee1a2930"
+
+[[files]]
+file = "mods/Insane tnt 1.20.1 version 1.4 Fabric.jar"
+hash = "10b16204300e5376a40a655ac5c1d412cc851e37a50490a5b587213ce2374311"
+
+[[files]]
+file = "mods/MoreLeads-fabric-1.20.1-1.3.0.jar"
+hash = "d6e1d4962653ee087e1efec8457d235f5941c318361725f78a4bb8058ff743a2"
+
+[[files]]
+file = "mods/connectivity-fabric-1.20.1-7.6.jar"
+hash = "e7314a5ccb1952ba0430e3a69dd9c13bf79c2f3eee48359d2f6d08a57a9e4a23"
+
+[[files]]
+file = "mods/cupboard-fabric-1.20.1-3.7.jar"
+hash = "6d754fa688818e46121ddce930abf71a5e6e9dca500381c71bf876acc6b85e28"
+
+[[files]]
+file = "mods/fabric-api-0.92.7+1.20.1.jar"
+hash = "d5e7750a599ee23d1e8ce1716f27c4761f4e7a84e8a08d5eb8f0ad8c155c8cb1"
+
+[[files]]
+file = "mods/fancymenu_fabric_3.11.0_MC_1.20.1.jar"
+hash = "9e290648640aa409258a484717da7bf406c08d8608f159e3b8a31d05fdb7d3f2"
+
+[[files]]
+file = "mods/gravity-changer-1.1.2+mc1.20.1.jar"
+hash = "f7548163dbc68f1fa82fed85453178ce2881f7bf3cd97334136f0c1ac11153b8"
+
+[[files]]
+file = "mods/immersive-portals-5.2.0-mc1.20.1-fabric.jar"
+hash = "e1a318c696a16158b93855da9d4fcd4f606fc6b1053f08328d013b9cf23fa76e"
+
+[[files]]
+file = "mods/immersive_paintings-0.6.13+1.20.1-fabric.jar"
+hash = "ecd7ef5e513e8f6b74bb3ed045f235deef83c1e469bf34d73885662c91511434"
+
+[[files]]
+file = "mods/iris-1.7.6+mc1.20.1.jar"
+hash = "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
+
+[[files]]
+file = "mods/konkrete_fabric_1.8.1_MC_1.20.1.jar"
+hash = "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6"
+
+[[files]]
+file = "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar"
+hash = "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7"
+
+[[files]]
+file = "mods/panorama/panorama-17963909035.zip"
+hash = "7337bd672af17c8798763ed2ff42797a275955403c288a186c269fed4efcd5c5"
+
+[[files]]
+file = "mods/panorama/panorama-17963909700.zip"
+hash = "baa74e1fd82a19cabcdde5ce4b0d66db3292650c46a4169d1e17a010ab234c03"
+
+[[files]]
+file = "mods/puzzle-fabric-2.3.0+1.20.1.jar"
+hash = "76d3405214fc7e68ebafee557bb94275b80de08d05887b6cc81839ebe5e42224"
+
+[[files]]
+file = "mods/sodium-fabric-0.5.13-mc1.20.1.jar"
+hash = "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
+
+[[files]]
+file = "mods/watermedia-3.0.3.jar"
+hash = "e30dc528351b897999f8cbd99f3e73a4e3cec02c6e54f51eaf15b91a09ea1fc2"
+
+[[files]]
+file = "mods/watermedia-binaries-3-0-4.pw.toml"
+hash = "c98fb2a0e12d925cba2d56a33aa5cf61603633a2c4313fe10f9f4c38b04b9f79"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-mod-7.2.15-1.20.1-fabric-forge (1).jar"
+hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-1.20.1-1.40.16.jar"
+hash = "1272928dca90c2bfa209f7a3e80aedd742e2438ab0b6a769b29ac8010bedffd9"
+
+[[files]]
+file = "resourcepacks/Swastonia Epsilon Edition.zip"
+hash = "784e4b03bdbd38b5d11693309bde9cbdad76aa40a62555910fb5e912a4548b98"
+
+[[files]]
+file = "resourcepacks/ru_ru.json"
+hash = "ccbbbd56fa8f9a9b0d757b67c6261b13bb8906e67d15f070e9c67d38a9151818"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip"
+hash = "669d29e01d52bf9d8bb9f63c4c4131e5e5a9e0ebcff397f135803acbf0b88d94"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip.txt"
+hash = "9fded98691bc94ee5cdbb303272aac75000ef3f7ef6ecdf0aa2282e4ae8bcd17"

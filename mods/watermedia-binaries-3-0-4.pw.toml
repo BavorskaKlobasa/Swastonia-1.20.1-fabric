@@ -1,0 +1,8 @@
+name = "watermedia_binaries-3.0.4"
+filename = "watermedia_binaries-3.0.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/BavorskaKlobasa/Swastonia-1.20.1-fabric/releases/download/largebitches/watermedia_binaries-3.0.4.jar"
+hash-format = "sha256"
+hash = "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3"
