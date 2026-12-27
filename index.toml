@@ -5,11 +5,6 @@ file = "README.md"
 hash = "a119a8b46d0cfe709c6243c7752d87f721999a60f78fb5b5b5ec3f20b7cd2d98"
 
 [[files]]
-file = "cavebuilderpack.pw.toml"
-hash = "234146eb9baf3376eb4ff1897cdd8419af31ce4dac953231bcda7e39133c3723"
-metafile = true
-
-[[files]]
 file = "config/fancymenu/animation_controller_states.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
