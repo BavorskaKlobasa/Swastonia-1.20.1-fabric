@@ -474,6 +474,10 @@ file = "mods/xaeroworldmap-fabric-1.20.1-1.40.16.jar"
 hash = "1272928dca90c2bfa209f7a3e80aedd742e2438ab0b6a769b29ac8010bedffd9"
 
 [[files]]
+file = "options.txt"
+hash = "1b40b140b18a66cca6de3b7b25a8ae2ef56da3b06f3788a98092f2e14b12d632"
+
+[[files]]
 file = "resourcepacks/Swastonia Epsilon Edition.zip"
 hash = "784e4b03bdbd38b5d11693309bde9cbdad76aa40a62555910fb5e912a4548b98"
 

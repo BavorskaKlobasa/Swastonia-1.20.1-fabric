@@ -1,0 +1,8 @@
+fullscreen:true
+renderDistance:30
+simulationDistance:15
+maxFps:120
+renderClouds:"true"
+resourcePacks:["vanilla","fabric","file/Swastonia Epsilon Edition.zip"]
+lang:ru_ru
+guiScale:2
