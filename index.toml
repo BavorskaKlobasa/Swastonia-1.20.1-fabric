@@ -333,6 +333,10 @@ file = "config/immersive_portals.json"
 hash = "1b349fa24ead559abb0a140d8e9fa788b80627791c83eee9be901751762b6b20"
 
 [[files]]
+file = "config/iris.properties"
+hash = "f9aab80a0eee5386ff028a07e0fae72f46ec41ce89f6a9fac905e9eedf7b60e5"
+
+[[files]]
 file = "config/konkrete/locals/de_de.local"
 hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
 
