@@ -389,6 +389,10 @@ file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
+file = "config/yosbr/options.txt"
+hash = "8511b0a462badd80ac827474bbc20a2bc1dd591bf450e470cd02c18af76913ac"
+
+[[files]]
 file = "mods/connectivity.pw.toml"
 hash = "dfb3791da12798522449390e0bd4199ee47ee682c10e37dffa534713decd9913"
 metafile = true
@@ -491,8 +495,9 @@ hash = "3739dc303e80858ccf5ca4f5d35cef5bd1074ef1410bf8587c658a5aa3b8c7c3"
 metafile = true
 
 [[files]]
-file = "options.txt"
-hash = "8511b0a462badd80ac827474bbc20a2bc1dd591bf450e470cd02c18af76913ac"
+file = "mods/yosbr.pw.toml"
+hash = "bbbcf529b4c35f04e733922ca06dde4aac8d97a556e4396da25d99e2d079c0c9"
+metafile = true
 
 [[files]]
 file = "resourcepacks/Swastonia Epsilon Edition.zip"
