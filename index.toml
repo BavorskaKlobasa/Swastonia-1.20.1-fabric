@@ -457,14 +457,6 @@ hash = "29b11e5e9d937656dc539d76525eeee0a47b83367ebac681c2c515c8cfaffa4c"
 metafile = true
 
 [[files]]
-file = "mods/panorama/panorama-17963909035.zip"
-hash = "7337bd672af17c8798763ed2ff42797a275955403c288a186c269fed4efcd5c5"
-
-[[files]]
-file = "mods/panorama/panorama-17963909700.zip"
-hash = "baa74e1fd82a19cabcdde5ce4b0d66db3292650c46a4169d1e17a010ab234c03"
-
-[[files]]
 file = "mods/puzzle.pw.toml"
 hash = "0e9269ed8c941802707bf021f450abafeb0d2e845941ba2b3934d663933bf9c7"
 metafile = true
@@ -502,10 +494,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/Swastonia Epsilon Edition.zip"
 hash = "784e4b03bdbd38b5d11693309bde9cbdad76aa40a62555910fb5e912a4548b98"
-
-[[files]]
-file = "resourcepacks/ru_ru.json"
-hash = "ccbbbd56fa8f9a9b0d757b67c6261b13bb8906e67d15f070e9c67d38a9151818"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip"
